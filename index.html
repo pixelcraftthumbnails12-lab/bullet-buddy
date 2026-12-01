@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bullet Buddy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header>
+            <h1>🏍️ Bullet Buddy</h1>
+            <p>Your ride, your journey.</p>
+        </header>
+
+        <main>
+            <section class="hero">
+                <h2>Ride Together.</h2>
+                <p>Book a seat on my Bullet for just ₹60.</p>
+            </section>
+
+
+<section class="booking-card">
+    <h2>Book Your Bullet Seat 🏍️</h2>
+
+    <label>Enter 4-Digit Bullet ID</label>
+    <input
+        type="text"
+        id="bulletId"
+        placeholder="Enter 1080"
+        maxlength="4"
+        inputmode="numeric"
+    >
+
+    <button id="checkBtn">Find My Bullet</button>
+
+    <div id="result"></div>
+</section>
+
+
+            <section class="fare">
+                <h2>₹60</h2>
+                <p>Fixed booking amount</p>
+            </section>
+        </main>
+
+<section class="booking-card" id="adminPanel">
+
+    <h2>🏍️ Rider Dashboard</h2>
+
+    <p style="color:#aaa;margin-bottom:20px;">
+        Welcome, Vedansh!
+    </p>
+
+    <div class="fare">
+        <h2 id="totalBookings">0</h2>
+        <p>Total Booking Requests</p>
+    </div>
+
+    <div class="fare">
+        <h2 id="confirmedBookings">0</h2>
+        <p>Confirmed Bookings</p>
+    </div>
+
+    <h3 style="margin-bottom:15px;">Recent Bookings</h3>
+
+    <div id="bookingList">
+        <p style="color:#aaa;">No bookings yet.</p>
+    </div>
+
+</section>
+
+        <footer>
+            <p>© 2026 Bullet Buddy</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
